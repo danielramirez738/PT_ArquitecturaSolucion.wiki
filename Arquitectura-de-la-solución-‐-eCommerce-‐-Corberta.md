@@ -18,12 +18,12 @@ _Diagrama que ilustra en términos generales la solución interacciones y actore
 
 ## Estilos de arquitectura
 
-*N capas
-*Event Driven
-*Microservicios
-*REST
+* N capas
+* Event Driven
+* Microservicios
+* REST
 
-##Tácticas de Arquitectura
+## Tácticas de Arquitectura
 
 ### Integración
 
