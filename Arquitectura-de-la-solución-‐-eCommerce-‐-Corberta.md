@@ -11,7 +11,56 @@ La compañía requiere realizar ventas de productos al detal a través de intern
 * Los componentes en iniciativas de transformación como ERP y CRM en onprem, se asumen como monolíticos acoplados en procesos de transformación.
 * El diseño de los diagramas atiende como sugerencia el diagrama de referencias de la prueba y notación UML
 
+## Diagrama de contexto
 
+_Diagrama que ilustra en términos generales la solución interacciones y actores principales – Procesos, sistemas y usuario_
+
+
+## Estilos de arquitectura
+
+*N capas
+*Event Driven
+*Microservicios
+*REST
+
+##Tácticas de Arquitectura
+
+### Integración
+
+* Encapsulamiento
+* Adherencia a los estándares - REST
+* Orquestación 
+
+### Mantenibilidad
+
+* Incrementar la cohesión y reducir el acoplamiento
+* Segmentación de responsabilidades
+* Segmentación por dominios
+
+### Seguridad
+
+* Autenticación y autorización
+* Expiración de tokens dinámicos
+* Auditoria y monitoreo
+* Mínimo privilegio
+* Cifrado en reposo y transporte
+
+### Disponibilidad
+
+* Balanceo de cargas
+* Redundancia activa
+* Asyncronismo 
+
+## Atributos de calidad
+* Auditabilidad
+* Disponibilidad
+* Seguridad
+* Mantenibilidad
+* Interoperabilidad
+
+## Otros atributos
+* Escalabilidad:
+* Elasticidad:
 
 
 
