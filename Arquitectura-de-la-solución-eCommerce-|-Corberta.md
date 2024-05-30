@@ -68,6 +68,11 @@ _Diagrama que ilustra en términos generales la solución interacciones y actore
 * Escalabilidad: Contemplar un crecimiento de manera horizontal, es decir, desplegando nuevos nodos o instancias en caso que la concurrencia y la carga de trabajo se acerque y se mantenga en un 60%. Enfocado en un crecimiento a largo plazo.
 * Elasticidad: Aumentar capacidades de componentes para asegurar el servicio. Dicho atributo se contempla para momentos de alta concurrencia, ej: promociones y días especiales black Friday.  En momento de disminuir los picos de concurrencia las capacidades decrecen a las establecidas inicialmente y se realiza el pago por lo usado.
 
+## Arquitectura de solución
+
+IMAGE
+
+_Diagrama de componentes _
 
 
 
