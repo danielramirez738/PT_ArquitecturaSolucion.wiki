@@ -42,10 +42,11 @@ _Diagrama que ilustra en términos generales la solución interacciones y actore
 ### Seguridad
 
 * Autenticación y autorización
-* Expiración de tokens dinámicos
+* Token control de acceso  
 * Auditoria y monitoreo
 * Mínimo privilegio
 * Cifrado en reposo y transporte
+* API Gateway
 
 ### Disponibilidad
 
