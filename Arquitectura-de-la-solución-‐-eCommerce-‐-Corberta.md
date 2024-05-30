@@ -13,6 +13,8 @@ La compañía requiere realizar ventas de productos al detal a través de intern
 
 ## Diagrama de contexto
 
+![](https://github.com/danielramirez738/PT_ArquitecturaSolucion/blob/a6f97bde9f4770c822f9ed6522b4fdbb2b5819c6/DContexto.png)
+
 _Diagrama que ilustra en términos generales la solución interacciones y actores principales – Procesos, sistemas y usuario_
 
 
