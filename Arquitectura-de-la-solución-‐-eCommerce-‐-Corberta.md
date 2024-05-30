@@ -52,6 +52,7 @@ _Diagrama que ilustra en términos generales la solución interacciones y actore
 * Balanceo de cargas
 * Redundancia activa
 * Asyncronismo 
+* Publicador - Suscriptor
 
 ## Atributos de calidad
 * Auditabilidad
