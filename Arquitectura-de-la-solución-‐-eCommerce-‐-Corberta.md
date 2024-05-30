@@ -9,6 +9,7 @@ La compañía requiere realizar ventas de productos al detal a través de intern
 * Contemplando las diferentes líneas de negocio, se asume una customización media por cada una, por este motivo se contemplan soluciones PaaS más adecuada para la solución. 
 * Se asume que no se cuentan con tipo de restricciones de costos para la solución, sin embargo, la propuesta es sensible a proponer la mejor alternativa. 
 * Los componentes en iniciativas de transformación como ERP y CRM en onprem, se asumen como monolíticos acoplados en procesos de transformación.
+* El diseño de los diagramas atiende como sugerencia el diagrama de referencias de la prueba y notación UML
 
 
 
