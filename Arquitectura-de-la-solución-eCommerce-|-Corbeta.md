@@ -37,7 +37,7 @@ _Diagrama que ilustra en términos generales la solución interacciones y actore
 
 ### Mantenibilidad
 
-* Incrementar la cohesión y reducir el acoplamiento
+* Alta cohesión y bajo acoplamiento
 * Segmentación de responsabilidades
 * Segmentación por dominios
 
