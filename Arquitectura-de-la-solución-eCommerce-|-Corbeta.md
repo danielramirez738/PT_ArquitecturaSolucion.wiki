@@ -75,7 +75,7 @@ _Diagrama que ilustra en términos generales la solución interacciones y actore
 _Diagrama de componentes_
 
 
-## Descripción del diagrama - Criterios de Arquitectura de la solución
+## Criterios de Arquitectura de la solución
 
 
 
