@@ -72,7 +72,9 @@ _Diagrama que ilustra en términos generales la solución interacciones y actore
 
 IMAGE
 
-_Diagrama de componentes _
+_Diagrama de componentes_
+
+
 
 
 
