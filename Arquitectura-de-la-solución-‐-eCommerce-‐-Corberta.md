@@ -1,4 +1,4 @@
-# Alcance funcional de la solución
+## Alcance funcional de la solución
 
 La compañía requiere realizar ventas de productos al detal a través de internet y de una plataforma de eCommerce, teniendo la trazabilidad del proceso completo, desde la visualización y compra hasta la entrega de los productos al cliente. La compañía cuenta con diferentes unidades de negocio que operan de forma independiente y con modelos operativos diferentes, por lo tanto, se requiere que dicha plataforma sirva para todas las unidades de negocio.
 
