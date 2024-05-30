@@ -70,7 +70,7 @@ _Diagrama que ilustra en términos generales la solución interacciones y actore
 
 ## Arquitectura de solución
 
-IMAGE
+![](https://github.com/danielramirez738/PT_ArquitecturaSolucion/blob/c47911852e1633a9d845e610256c69194efa6e80/DcomponentesV2.png)
 
 _Diagrama de componentes_
 
