@@ -101,14 +101,45 @@ Buscando consistencia de datos, se propone un esquema de bases de datos relacion
 
 Para estrategias de datos, análisis para la toma de decisiones, se proponen un datalake sobre S2 y log de auditoría y seguimiento, los datos será engestados casi en tiempo real, mitigando latencia en las BD relacionales. Adicional, se contemplará una capa de visualización en modalidad SaaS como powerBI, mediante conectores consumir los datos requeridos para la visualización del usuario de negocio.
 
+Buscando mitigar perdidas de datos o peticiones, se propone la creación de un gestor de eventos - quien llevará los tipos de eventos relacionados a la trazabilidad de las compras, de esta manera tendrá un microservicio suscriptor encargado de leer posibles eventos de alto impacto que deba entregarle al microservicio responsable.
+
 Tanto para entornos cloud como onprem se proponen componentes de borde – firewall – para protección y gestión de la red.
+
+El protocolo propuesto para las diferentes peticiones es bajo HTTPS y Oauth2.0 - usuarios cotnraseña y token de expiración en el tiempo.
+
+Para esquemas de monitoreo y auditabilidad, adicionales a los que los servicios nativos de nube cuentan, se propone un esquema de observabilidad con herramientas como Dynatrace, que permitirá conocer el end-to-end del comportamiento de la arquitectura.
+
+El diseño de la arquitectura satisface los requerimientos funcionales y no funcionales considerados, dando Prioridad atributos como la disponibilidad, seguridad y mantenibilidad.
+
+## Dominio de integración
+
+![](https://github.com/danielramirez738/PT_ArquitecturaSolucion/blob/main/DC_integracion.png)
+
+- iPaaS Mulesoft: Herramienta para gestionar el ciclo de vida de las APIs, incluyendo su creación, implementación, seguridad, y análisis.
+
+- IBM BUS: plataforma de integración empresarial que facilita la conexión y comunicación entre diferentes aplicaciones, sistemas y servicios, permitiendo tambien llevar el flujo de los datos transaccionales
+
+- API gateway: Punto de entrada único para todos los clientes de las APIs. Su función principal es gestionar y orquestar el tráfico de las solicitudes API hacia los diferentes microservicios en el backend.
+
+- Qeue: Servicio de mensajería o middleware, permite la comunicación y el intercambio de datos entre aplicaciones y sistemas de manera asíncrona mediante el uso de colas. Estos servicios son fundamentales en la arquitectura de microservicios y otros sistemas distribuidos.
+
+## Dominio de seguridad e infraestructura
+
+![](https://github.com/danielramirez738/PT_ArquitecturaSolucion/blob/main/DC_inf_seg.png)
+
+- Firewall: Componente de borde de seguridad de red que monitorea y controla el tráfico de red entrante y saliente basado en reglas de seguridad preestablecidas. permite establecer una barrera entre una red interna confiable y segura y otra red externa, como Internet.
+
+- Active Directory: Componente que proporciona una manera estructurada y centralizada de administrar y organizar recursos de red, como usuarios, así como políticas de seguridad y acceso a estos recursos.
+
+- Direct connect: Permite establecer una conexión de red dedicada y privada entre los entornos cloud y onprem sin pasar por internet.
+
+- EKS: Componente que facilita la ejecución de Kubernetes en AWS sin la necesidad de instalar, operar y mantener sus propio clúster de Kubernetes. EKS permite desplegar, gestionar y escalar aplicaciones basadas en contenedores permitiendo la orquestación de los mismos.
 
 ## Dominio de datos
 
 ![](https://github.com/danielramirez738/PT_ArquitecturaSolucion/blob/main/DC_data.png)
 
-
-
-
+- RDS: Gestor de bases de datos relacionales con esalamiento vertical-horizontal 
+- S3:  Almacenamiento de datos y objetos de gran capacidad con escalamiento casi ilimitado
 
 
