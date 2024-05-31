@@ -77,6 +77,33 @@ _Diagrama de componentes_
 
 ## Criterios de Arquitectura de la solución
 
+La arquitectura de la solución se propone bajo diferentes criterios, tales como:
+
+* Crear un entorno ecommerce que satisfaga todos los requerimientos funcionales de las diferentes líneas de negocio, buscando una solución flexible y que pueda evolucionar en el tiempo buscando el menor impacto técnico 
+* Continuar el camino a la nube
+* Disminuir el vendor lock-in 
+* No evolucionar datacenter locales y buscar la jubilación de infraestructura
+
+Se propone como capa de presentación la implementación de magento cloud, ecommerce multi tienda desplegados como plataforma en entorno nube de Aws, permitirá customizar según las diferentes líneas de negocio su presentación dentro de un mismo entorno.
+
+Para mejora la experiencia de usuarios se propone la implementación de servicios entrega de contenido como CloudFront, permitirá persistir contenido como imágenes, videos, audios y demás para una respuesta más rápida al momento de consulta de productos en línea. El componente actualizará su contenido casi en tiempo real sin afectar la experiencia del usuario.
+Los esquemas de autenticación y autorización de los usuarios se realizarán mediante directorio Activo.
+
+Garantizando unos mejores tiempos de respuesta para transacciones en componentes onpremise, se propone la implementación de Direct Connect, como canal dedicado de comunicación entre entorno cloud-onprem.
+
+Se propone un esquema de API, administrado bajo el componente de integración MuleSoft, dicho esquema contemplara APIs de dominio de negocio, que podrán ser evolutivas y usadas por las diferentes líneas de negocio.
+
+Para esquemas de aliados, se contará de igual Manera con API Partner que podrán ser consumidas o invocadas desde un componente API Gateway, las APIs podrá ser usadas por los diferentes aliados bajo los esquemas b2b, b2c, c2b, c2c.
+
+Pensando en la evolución de negocio y posibles reglas a futuro, se propone una capa de microservicios segmentados por dominios de negocio y relacionada con sus respectiva interface -API – los microservicios contarán con la lógica de negocio por dominio, podrán ser customizables mitigando altos impactos en el diseño de la solución y concentrados las lógicas en componentes con responsabilidades bien definidas.
+
+Buscando consistencia de datos, se propone un esquema de bases de datos relacionados sobre RDS de AWS, las bases de datos transaccionales obedecen a cada uno de los microservicios propuestos, evitando afectaciones por datos compartidos y antipatrones de diseño de software.
+
+Para estrategias de datos, análisis para la toma de decisiones, se proponen un datalake sobre S2 y log de auditoría y seguimiento, los datos será engestados casi en tiempo real, mitigando latencia en las BD relacionales. Adicional, se contemplará una capa de visualización en modalidad SaaS como powerBI, mediante conectores consumir los datos requeridos para la visualización del usuario de negocio.
+
+Tanto para entornos cloud como onprem se proponen componentes de borde – firewall – para protección y gestión de la red.
+
+
 
 
 
