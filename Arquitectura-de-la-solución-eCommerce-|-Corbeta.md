@@ -91,7 +91,7 @@ Los esquemas de autenticación y autorización de los usuarios se realizarán me
 
 Garantizando unos mejores tiempos de respuesta para transacciones en componentes onpremise, se propone la implementación de Direct Connect, como canal dedicado de comunicación entre entorno cloud-onprem.
 
-Se propone un esquema de API, administrado bajo el componente de integración MuleSoft, dicho esquema contemplará APIs por dominio de negocio, que podrán ser evolutivas y usadas por las diferentes líneas de negocio.
+Se propone un esquema de API, administrado bajo el componente de integración MuleSoft, dicho esquema contemplará APIs canónicas, por dominio de negocio, que podrán ser evolutivas y usadas por las diferentes líneas de negocio.
 
 Para esquemas de aliados, se contará de igual Manera con API Partner que podrán ser consumidas o invocadas desde un componente API Gateway, las APIs podrá ser usadas por los diferentes aliados bajo los esquemas b2b, b2c, c2b, c2c.
 
