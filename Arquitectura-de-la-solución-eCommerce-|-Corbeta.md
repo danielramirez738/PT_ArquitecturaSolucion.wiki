@@ -111,11 +111,13 @@ Para esquemas de monitoreo y auditabilidad, adicionales a los que los servicios 
 
 El diseño de la arquitectura satisface los requerimientos funcionales y no funcionales considerados, dando Prioridad atributos como la disponibilidad, seguridad y mantenibilidad.
 
-## Disponibilidad
-
-Bajo el requerimiento de contar con una disponibilidad igual o mayor al 99% se realiza un calculo de disponibilidad lineal partiendo de lo SLA por los componentes más relevantes en entorno cloud, dando como resultado que se cumple de manera satisfactoria la disponibilidad esperada.
+## Calculo de disponibilidad.
 
 ![](https://github.com/danielramirez738/PT_ArquitecturaSolucion/blob/main/DisponibilidadLineal.png)
+
+_Bajo el requerimiento de contar con una disponibilidad igual o mayor al 99% se realiza un calculo de disponibilidad lineal partiendo de lo SLA por los componentes más relevantes en entorno cloud, dando como resultado que se cumple de manera satisfactoria la disponibilidad esperada._
+
+
 
 ## Dominio de integración
 
