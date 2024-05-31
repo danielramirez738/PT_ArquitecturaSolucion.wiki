@@ -103,6 +103,11 @@ Para estrategias de datos, análisis para la toma de decisiones, se proponen un 
 
 Tanto para entornos cloud como onprem se proponen componentes de borde – firewall – para protección y gestión de la red.
 
+## Dominio de datos
+
+![](https://github.com/danielramirez738/PT_ArquitecturaSolucion/blob/main/DC_data.png)
+
+
 
 
 
