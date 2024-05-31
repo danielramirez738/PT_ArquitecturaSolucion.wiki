@@ -111,7 +111,7 @@ Para esquemas de monitoreo y auditabilidad, adicionales a los que los servicios 
 
 El diseño de la arquitectura satisface los requerimientos funcionales y no funcionales considerados, dando Prioridad atributos como la disponibilidad, seguridad y mantenibilidad.
 
-## Calculo de disponibilidad.
+## Calculo de disponibilidad
 
 ![](https://github.com/danielramirez738/PT_ArquitecturaSolucion/blob/main/DisponibilidadLineal.png)
 
@@ -147,7 +147,7 @@ _Bajo el requerimiento de contar con una disponibilidad igual o mayor al 99% se 
 
 ![](https://github.com/danielramirez738/PT_ArquitecturaSolucion/blob/main/DC_data.png)
 
-- RDS: Gestor de bases de datos relacionales con esalamiento vertical-horizontal 
+- RDS: Gestor de bases de datos relacionales con escalamiento vertical-horizontal 
 - S3:  Almacenamiento de datos y objetos de gran capacidad con escalamiento casi ilimitado
 
 
