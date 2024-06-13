@@ -1,1 +1,1 @@
-[Daniel Ramírez | LinkedIn](https://www.linkedin.com/in/danielramirez738/)
+[Daniel Ramírez Bedoya | LinkedIn](https://www.linkedin.com/in/danielramirez738/)
